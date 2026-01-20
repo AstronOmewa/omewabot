@@ -1,0 +1,5 @@
+venv/
+.claude/
+tmp*.*
+.*tmp*
+__pychache__/
